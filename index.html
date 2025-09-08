@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora do IR.</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Calculadora de Imposto de Renda 2025</h1>
+  <h2>Salário bruto:</h2>
+  <div>
+
+    <label for="SalarioBruto">Digite o salário bruto:</label>
+
+    <input type="number" id="salariobruto" placeholder="Ex: 5000.00" onkeypress="if(event.key=== 'Enter') calcularIR()"></div>
+
+    <button type="button" onclick="calcularIR()">Calcular IR</button>
+    <button onclick="limpar()">Limpar</button>
+
+    <p id="resultado"></p>
+    <h3>Resultado:</h3>
+    <p id="ValorIR"></p>
+    <p id="ValorLiquido"></p>
+  </div> 
+  <script src="calculadora.js"></script>
+    
+  </script>
+  
+</body>
+</html> 
